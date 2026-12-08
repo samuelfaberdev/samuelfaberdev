@@ -1,5 +1,5 @@
-<h1 align="center">Salut, moi c'est Samuel ! 👋</h1>
-<h3 align="center">Concepteur Développeur d'Applications Web et IA · Data Science</h3>
+<h1 align="center">Concepteur Développeur d'Applications Web et IA Junior · </h1>
+<h3 align="center">Salut, moi c'est Samuel ! 👋</h3>
 
 <p align="center">
   <a href="https://samuelfaber.dev/?utm_source=github"><img src="https://img.shields.io/badge/Portfolio-samuelfaber.dev-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -15,12 +15,12 @@
 
 ## 🙋‍♂️ À propos
 
-Après une formation initiale en **maintenance industrielle puis biomédicale**, je me suis reconverti dans le **développement web** à la Wild Code School, où j'ai obtenu les titres de Développeur Web et Web Mobile, puis de Concepteur Développeur d'Applications.
+Après une formation initiale en **maintenance industrielle puis biomédicale**, je me suis reconverti dans le **développement web** à la Wild Code School, où j'ai suivi les formations de Développeur Web et Web Mobile, puis de Concepteur Développeur d'Applications.
 
 J'ai ensuite poursuivi vers la **Data Science et l'IA** avec le **Bootcamp Data Science & AI du Wagon** (2026), sanctionné par le titre RNCP niveau 6 _Concepteur Développeur en Intelligence Artificielle et Analyse Big Data_.
 
-- 🎯 **Je recherche** une **alternance (niveau 7)** ou un **CDI en Data Science** plus spécifiquement en **Data Engineering ou MLOps**
-- 📍 Région **nazairienne et nantaise**, sur site, en hybride ou en télétravail (peu importe la région)
+- 🎯 **Je recherche** une **alternance (niveau 7)** plus spécifiquement en **MLOps ou Data Engineering** (ouvert au proposition de **CDI**)
+- 📍 Région de **Saint-Nazaire ou Nantes**, sur site, en hybride ou en télétravail intégral si autre région
 - 👨‍🏫 Ancien **Teaching Assistant** : j'aime transmettre et expliquer
 - 💬 Pour me contacter : [samuelfaber.dev](https://samuelfaber.dev/?utm_source=github#contact) ou [samuel.faber.dev@gmail.com](mailto:samuel.faber.dev@gmail.com)
 
@@ -38,7 +38,6 @@ J'ai ensuite poursuivi vers la **Data Science et l'IA** avec le **Bootcamp Data 
 ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Dataiku](https://img.shields.io/badge/Dataiku-2AB1AC?style=for-the-badge&logo=dataiku&logoColor=white)
 
 ### 🚀 MLOps & Cloud
 
@@ -54,9 +53,6 @@ J'ai ensuite poursuivi vers la **Data Science et l'IA** avec le **Bootcamp Data 
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 
 ### 🎨 Front-end
 
@@ -67,7 +63,6 @@ J'ai ensuite poursuivi vers la **Data Science et l'IA** avec le **Bootcamp Data 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
 ### ⚙️ Back-end & bases de données
 
@@ -106,15 +101,15 @@ J'ai ensuite poursuivi vers la **Data Science et l'IA** avec le **Bootcamp Data 
 ## 🎓 Formations
 
 - 🤖 **Titre RNCP niveau 6, Concepteur Développeur en IA et Analyse Big Data** (option Data Science) · [Le Wagon](https://www.lewagon.com/fr) · 2026
-- 💻 **Titre RNCP niveau 6, Concepteur Développeur d'Applications** · [Wild Code School](https://wildcodeschool.fr/) · 2023 - 2024
-- 🌐 **Titre RNCP niveau 5, Développeur Web et Web Mobile** · [Wild Code School](https://wildcodeschool.fr/) · 2023
+- 💻 **Concepteur Développeur d'Applications** · [Wild Code School](https://wildcodeschool.fr/) · 2023 - 2024
+- 🌐 **Développeur Web et Web Mobile** · [Wild Code School](https://wildcodeschool.fr/) · 2023
 - 🏥 **Licence Pro Ingénierie et Maintenance Biomédicales** · IUT de Lorient · 2008 - 2009
 - ⚙️ **DUT Génie Industriel et Maintenance** · IUT de Saint-Nazaire · 2005 - 2007
 
 ## 💼 Expériences
 
-- 📊 **Data Scientist / Analyst**, stage · [Datatop](https://datatop.fr/) · 2026 : préparation de données et workflows Dataiku, entraînement et évaluation de modèles de Machine Learning
-- 🐧 **DevOps / SysAdmin**, stage · [Aukfood](https://www.aukfood.fr/) · 2026 : pipeline de déploiement automatisé de VM (Proxmox, OpenTofu, Ansible)
+- 📊 **Data Scientist / Analyst**, stage · [Datatop](https://datatop.fr/) · 2026 : immersion en Data, découverte de la préparation de données et des workflows Dataiku, de l'entraînement et de l'évaluation de modèles de Machine Learning
+- 🐧 **DevOps / SysAdmin**, stage · [Aukfood](https://www.aukfood.fr/) · 2026 : immersion DevOps/SysAdmin, exploration d'une pipeline de déploiement automatisé de VM (Proxmox, OpenTofu, Ansible)
 - 👨‍🏫 **Teaching Assistant**, alternance · [Wild Code School](https://wildcodeschool.fr/) · 2023 - 2024 : assistant formateur sur le bootcamp Développeur Web et Web Mobile
 - 🎮 **Développeur web**, stage · WanDev · 2022 : premiers pas en HTML, CSS et JavaScript
 
@@ -122,7 +117,7 @@ J'ai ensuite poursuivi vers la **Data Science et l'IA** avec le **Bootcamp Data 
 
 - **Le Wagon**, Data Science & AI Bootcamp · 2026
 - **AXA**, TOP Scorer au Challenge du Meilleur·e étudiant·e en informatique de France · 2024
-- **CodinGame**, Bronze en Algorithms, AI et Coding Speed
+- **CodinGame**, Bronze en Algorithms, AI et Coding Speed · 2023
 
 ## 🌍 Langues
 
