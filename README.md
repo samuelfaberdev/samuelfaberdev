@@ -1,4 +1,4 @@
-<h1 align="center">Concepteur Développeur d'Applications Web et IA Junior · </h1>
+<h1 align="center">Développeur Web et IA · En route vers le MLOps et Data Engineering</h1>
 <h3 align="center">Salut, moi c'est Samuel ! 👋</h3>
 
 <p align="center">
