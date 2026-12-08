@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://samuelfaber.dev/?utm_source=github"><img src="https://img.shields.io/badge/Portfolio-samuelfaber.dev-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/samuel-faber-developpeur-web-fullstack-data-scientist-nantes/"><img src="https://img.shields.io/badge/LinkedIn-Samuel%20Faber-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/samuelfaberdev/"><img src="https://img.shields.io/badge/LinkedIn-Samuel%20Faber-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:samuel.faber.dev@gmail.com"><img src="https://img.shields.io/badge/Email-samuel.faber.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -194,7 +194,7 @@ Je m'investis aussi dans plusieurs communautés et initiatives associatives :
 
 Tu souhaites échanger autour du développement logiciel, du MLOps, du DevOps ou d'une opportunité professionnelle ?
 
-Retrouve-moi sur [LinkedIn](https://www.linkedin.com/in/samuel-faber-developpeur-web-fullstack-data-scientist-nantes/) ou contacte-moi directement depuis [mon portfolio](https://samuelfaber.dev/?utm_source=github#contact).
+Retrouve-moi sur [LinkedIn](https://www.linkedin.com/in/samuelfaberdev/) ou contacte-moi directement depuis [mon portfolio](https://samuelfaber.dev/?utm_source=github#contact).
 
 <p align="center">
   <picture>
