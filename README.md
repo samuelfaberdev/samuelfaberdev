@@ -1,7 +1,6 @@
 <h1 align="center">Développeur Web &amp; IA Junior</h1>
 <p align="center"><strong>En route vers le MLOps &amp; DevOps</strong></p>
 <p align="center">Salut, moi c'est Samuel ! 👋</p>
-<p align="center"><a href="https://samuelfaber.dev/?utm_source=github#contact">📫 Contact</a></p>
 
 <p align="center">
   <a href="https://samuelfaber.dev/?utm_source=github"><img src="https://img.shields.io/badge/Portfolio-samuelfaber.dev-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
