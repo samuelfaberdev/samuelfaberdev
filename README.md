@@ -159,7 +159,7 @@ Dans le cadre de mes formations, de mes immersions professionnelles et de mes pr
 - **Titre RNCP niveau 6 — Concepteur Développeur en Intelligence Artificielle et Analyse Big Data**, option Data Science · Le Wagon · 2026.
 - **Formation Concepteur Développeur d'Applications** · Wild Code School · 2023–2024.
 - **Formation Développeur Web et Web Mobile** · Wild Code School · 2023.
-- **Licence professionnelle Ingénierie et Maintenance Biomédicales** · IUT de Lorient · 2008–2009.
+- **Formation Licence professionnelle Ingénierie et Maintenance Biomédicales** · IUT de Lorient · 2008–2009.
 - **DUT Génie Industriel et Maintenance** · IUT de Saint-Nazaire · 2005–2007.
 
 ## 🏅 Certifications et distinctions
