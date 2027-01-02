@@ -1,5 +1,5 @@
 <h1 align="center">Développeur Web &amp; IA Junior</h1>
-<p align="center"><strong>En route vers le MLOps &amp; DevOps</strong></p>
+<p align="center"><strong>En route vers le DevOps &amp; MLOps</strong></p>
 <p align="center">Salut, moi c'est Samuel ! 👋</p>
 
 <p align="center">
@@ -16,11 +16,12 @@
 
 ## 🎯 Objectifs professionnels
 
-Je recherche une **alternance de niveau 7 en 2027** pour poursuivre ma spécialisation technique.
+Admis à la formation **Expert DevOps d'OpenClassrooms (RNCP niveau 7 — Bac+5)**, je recherche une **alternance en 2027** pour poursuivre ma spécialisation technique.
 
-- **MLOps Engineer** — objectif prioritaire.
-- **DevOps Engineer** — objectif secondaire.
-- Également ouvert aux opportunités en CDI.
+- **DevOps Engineer** — objectif prioritaire.
+- **MLOps Engineer** — également envisageable, avec une ambition de spécialisation à long terme.
+- Contrat d'apprentissage de 12 mois : 4 jours en entreprise et 1 jour en formation.
+- Disponible dès maintenant.
 
 📍 Loire-Atlantique — Nantes et Saint-Nazaire.
 
@@ -34,7 +35,7 @@ J'ai ensuite élargi mes compétences à la Data Science et à l'intelligence ar
 
 Aujourd'hui, je souhaite réunir ces différents domaines autour d'une problématique qui m'intéresse particulièrement : **le passage du prototype à la production**.
 
-À travers mes projets personnels, j'approfondis la conteneurisation, l'automatisation des déploiements, l'intégration continue, la supervision et la maintenance applicative.
+À travers mes projets personnels, j'approfondis la conteneurisation, l'intégration et la livraison continues (CI/CD), l'automatisation des déploiements, la supervision et la maintenance applicative. J'expérimente également l'assistance de l'IA dans le développement, en gardant la responsabilité des choix, de l'intégration et de la validation des résultats.
 
 Mon objectif est de contribuer à la conception de systèmes logiciels et d'IA fiables, sécurisés, maintenables et reproductibles.
 
@@ -42,8 +43,9 @@ Mon objectif est de contribuer à la conception de systèmes logiciels et d'IA f
 
 ## 🚀 Projets phares
 
-| Projet | Description | Technologies principales | Démo |
+| Projet | Description | Technologies principales | Démo / accès |
 |---|---|---|---|
+| 💬 [Messenger Desktop](https://github.com/samuelfaberdev/messenger-desktop) | Client Windows non officiel, léger et open source, développé avec l'assistance de l'IA. Chaîne CI/CD automatisée : contrôles qualité, compilation, installateur NSIS, vérification SHA-256 et publication de releases versionnées. | Rust, Tauri 2, WebView2, GitHub Actions, NSIS | [Télécharger](https://github.com/samuelfaberdev/messenger-desktop/releases/latest) |
 | 🥕 [Master Shelf](https://github.com/samuelfaberdev/Master-Shelf) | Détection d'ingrédients par Computer Vision et recommandation de recettes. Contribution au développement de l'API, à l'évolution du modèle YOLO et au déploiement. | Python, YOLO, FastAPI, scikit-learn | [Démo](https://mastershelf.samuelfaber.dev/) |
 | 🌐 [PortFolio](https://github.com/samuelfaberdev/PortFolio) | Portfolio bilingue auto-hébergé avec intégration et déploiement continus, surveillance automatique et suivi des visites. | Next.js, TypeScript, Docker, GitHub Actions, Umami | [Démo](https://samuelfaber.dev/?utm_source=github) |
 | 🔗 [ShortURL](https://github.com/samuelfaberdev/ShortURL) | Réducteur d'URL avec tableau de bord statistique, réalisé en autonomie. | Next.js, GraphQL, TypeORM, PostgreSQL, Docker | [Démo](https://smfb.me/) |
@@ -135,8 +137,10 @@ Dans le cadre de mes formations, de mes immersions professionnelles et de mes pr
 - Intelligence artificielle : Hugging Face, spaCy.
 - Infrastructure as Code : OpenTofu et Ansible.
 - Virtualisation : Proxmox VE.
-- Orchestration de conteneurs : Kubernetes.
+- Développement desktop : Rust, Tauri 2 et WebView2, expérimentés avec l'assistance de l'IA dans Messenger Desktop.
 - Observabilité et automatisation des infrastructures.
+
+**Technologies à acquérir pendant la formation Expert DevOps :** Terraform, Kubernetes, Prometheus, Grafana, AWS et Azure.
 
 ---
 
@@ -145,7 +149,7 @@ Dans le cadre de mes formations, de mes immersions professionnelles et de mes pr
 - 🐧 **Immersion professionnelle DevOps / SysAdmin — Aukfood (2026)**\
   Découverte pendant une semaine de Proxmox VE, OpenTofu et Ansible, dans le contexte du déploiement automatisé de machines virtuelles.
 
-- 📊 **Data Scientist / Analyst — Datatop (2026)**\
+- 📊 **Immersion professionnelle Data Science / Analyse de données — Datatop (2026)**\
   Stage d'immersion en Data : découverte de la préparation de données, des workflows Dataiku et de l'entraînement et de l'évaluation de modèles de Machine Learning.
 
 - 👨‍🏫 **Teaching Assistant — Wild Code School (2023–2024)**\
@@ -156,6 +160,7 @@ Dans le cadre de mes formations, de mes immersions professionnelles et de mes pr
 
 ## 🎓 Formations
 
+- **Expert DevOps — RNCP niveau 7 (Bac+5)** · OpenClassrooms · Admission confirmée, formation à venir en alternance.
 - **Titre RNCP niveau 6 — Concepteur Développeur en Intelligence Artificielle et Analyse Big Data**, option Data Science · Le Wagon · 2026.
 - **Formation Concepteur Développeur d'Applications** · Wild Code School · 2023–2024.
 - **Formation Développeur Web et Web Mobile** · Wild Code School · 2023.
@@ -192,7 +197,7 @@ Je m'investis aussi dans plusieurs communautés et initiatives associatives :
 
 ## 📫 Échangeons !
 
-Tu souhaites échanger autour du développement logiciel, du MLOps, du DevOps ou d'une opportunité professionnelle ?
+Tu souhaites échanger autour du développement logiciel, du DevOps, du MLOps ou d'une opportunité professionnelle ?
 
 Retrouve-moi sur [LinkedIn](https://www.linkedin.com/in/samuelfaberdev/) ou contacte-moi directement depuis [mon portfolio](https://samuelfaber.dev/?utm_source=github#contact).
 
